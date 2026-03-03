@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run MLOps job",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--input", "data.csv",
+        "--config", "config.yaml",
+        "--output", "metrics.json",
+        "--log-file", "run.log"
+      ]
+    }
+  ]
+}

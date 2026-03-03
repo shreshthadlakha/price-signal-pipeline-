@@ -1,0 +1,55 @@
+2026-03-02 05:24:32,445 [INFO] === Job started ===
+2026-03-02 05:24:32,445 [INFO] Loading config from: config.yaml
+2026-03-02 05:24:32,446 [INFO] Config loaded â€” seed=42, window=5, version=v1
+2026-03-02 05:24:32,446 [INFO] Loading dataset from: data.csv
+2026-03-02 05:24:32,464 [INFO] Dataset loaded â€” 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-02 05:24:32,465 [INFO] Computing rolling mean with window=5
+2026-03-02 05:24:32,468 [INFO] Rolling mean computed â€” 9996 valid rows (excluded 4 warmup rows)
+2026-03-02 05:24:32,468 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-03-02 05:24:32,470 [INFO] Metrics â€” rows_processed=10000, signal_rate=0.4991, latency_ms=25ms
+2026-03-02 05:24:32,471 [INFO] Metrics written to: metrics.json
+2026-03-02 05:24:32,471 [INFO] === Job completed successfully ===
+2026-03-02 12:34:30,810 [INFO] === Job started ===
+2026-03-02 12:34:30,810 [INFO] Loading config from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\config.yaml
+2026-03-02 12:34:30,814 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-02 12:34:30,816 [INFO] Loading dataset from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\data.csv
+2026-03-02 12:34:31,547 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-02 12:34:31,547 [INFO] Computing rolling mean with window=5
+2026-03-02 12:34:31,571 [INFO] Rolling mean computed — 9996 valid rows (excluded 4 warmup rows)
+2026-03-02 12:34:31,571 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-03-02 12:34:31,581 [INFO] Metrics — rows_processed=10000, signal_rate=0.4991, latency_ms=770ms
+2026-03-02 12:34:31,582 [INFO] Metrics written to: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\metrics.json
+2026-03-02 12:34:31,582 [INFO] === Job completed successfully ===
+2026-03-02 12:35:11,402 [INFO] === Job started ===
+2026-03-02 12:35:11,402 [INFO] Loading config from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\config.yaml
+2026-03-02 12:35:11,404 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-02 12:35:11,425 [INFO] Loading dataset from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\data.csv
+2026-03-02 12:35:11,475 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-02 12:35:11,476 [INFO] Computing rolling mean with window=5
+2026-03-02 12:35:11,481 [INFO] Rolling mean computed — 9996 valid rows (excluded 4 warmup rows)
+2026-03-02 12:35:11,482 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-03-02 12:35:11,492 [INFO] Metrics — rows_processed=10000, signal_rate=0.4991, latency_ms=89ms
+2026-03-02 12:35:11,495 [INFO] Metrics written to: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\metrics.json
+2026-03-02 12:35:11,497 [INFO] === Job completed successfully ===
+2026-03-02 12:35:34,464 [INFO] === Job started ===
+2026-03-02 12:35:34,464 [INFO] Loading config from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\config.yaml
+2026-03-02 12:35:34,465 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-02 12:35:34,465 [INFO] Loading dataset from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\data.csv
+2026-03-02 12:35:34,492 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-02 12:35:34,494 [INFO] Computing rolling mean with window=5
+2026-03-02 12:35:34,514 [INFO] Rolling mean computed — 9996 valid rows (excluded 4 warmup rows)
+2026-03-02 12:35:34,516 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-03-02 12:35:34,530 [INFO] Metrics — rows_processed=10000, signal_rate=0.4991, latency_ms=65ms
+2026-03-02 12:35:34,531 [INFO] Metrics written to: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\metrics.json
+2026-03-02 12:35:34,533 [INFO] === Job completed successfully ===
+2026-03-03 18:25:58,889 [INFO] === Job started ===
+2026-03-03 18:25:58,890 [INFO] Loading config from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\config.yaml
+2026-03-03 18:25:58,901 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-03 18:25:58,903 [INFO] Loading dataset from: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\data.csv
+2026-03-03 18:25:59,016 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-03 18:25:59,016 [INFO] Computing rolling mean with window=5
+2026-03-03 18:25:59,024 [INFO] Rolling mean computed — 9996 valid rows (excluded 4 warmup rows)
+2026-03-03 18:25:59,024 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-03-03 18:25:59,032 [INFO] Metrics — rows_processed=10000, signal_rate=0.4991, latency_ms=141ms
+2026-03-03 18:25:59,034 [INFO] Metrics written to: S:\Internship Assignments and Projects\PrimeTrade AI project\MLOps Project\Code\metrics.json
+2026-03-03 18:25:59,035 [INFO] === Job completed successfully ===
